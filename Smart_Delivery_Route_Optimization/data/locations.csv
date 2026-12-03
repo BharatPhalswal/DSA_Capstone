@@ -1,0 +1,8 @@
+Location,Connected_Location,Distance
+Warehouse,A,4
+Warehouse,B,2
+A,C,5
+B,C,1
+B,D,7
+C,E,3
+D,E,2
